@@ -1,0 +1,18 @@
+python manage.py shell
+
+from Core.models import Customer, AuditLog
+
+
+Customer.objects.count()
+
+
+AuditLog.objects.count()
+
+
+delete:
+
+Customer.objects.all().delete()
+AuditLog.objects.all().delete()
+
+
+quit() - exit the shell
